@@ -1,0 +1,71 @@
+/**
+ * Variables CSS - Jay Be Mobiliario
+ * Archivo de variables para fácil personalización del tema
+ */
+
+:root {
+    /* Colores principales */
+    --primary: #2c3e50;
+    --secondary: #e67e22;
+    --accent: #3498db;
+    --light: #ecf0f1;
+    --dark: #1a1a1a;
+    --white: #ffffff;
+    --shadow: rgba(0, 0, 0, 0.1);
+
+    /* Colores secundarios para gradientes */
+    --primary-dark: #34495e;
+    --secondary-dark: #d35400;
+
+    /* Colores de texto */
+    --text-primary: #1a1a1a;
+    --text-secondary: #666;
+    --text-light: rgba(255, 255, 255, 0.9);
+    --text-muted: #999;
+
+    /* Espaciado */
+    --spacing-xs: 0.5rem;
+    --spacing-sm: 1rem;
+    --spacing-md: 1.5rem;
+    --spacing-lg: 2rem;
+    --spacing-xl: 3rem;
+    --spacing-2xl: 4rem;
+    --spacing-3xl: 5rem;
+
+    /* Tamaños de fuente */
+    --font-xs: 0.9rem;
+    --font-sm: 0.95rem;
+    --font-base: 1rem;
+    --font-md: 1.1rem;
+    --font-lg: 1.2rem;
+    --font-xl: 1.3rem;
+    --font-2xl: 1.5rem;
+    --font-3xl: 2rem;
+    --font-4xl: 2.5rem;
+    --font-5xl: 3.5rem;
+
+    /* Border radius */
+    --radius-sm: 10px;
+    --radius-md: 15px;
+    --radius-lg: 20px;
+    --radius-xl: 25px;
+    --radius-full: 50%;
+
+    /* Sombras */
+    --shadow-sm: 0 2px 10px var(--shadow);
+    --shadow-md: 0 5px 20px var(--shadow);
+    --shadow-lg: 0 10px 30px rgba(0, 0, 0, 0.15);
+    --shadow-colored: 0 5px 15px rgba(230, 126, 34, 0.4);
+
+    /* Transiciones */
+    --transition-fast: 0.3s;
+    --transition-medium: 0.6s;
+    --transition-slow: 0.8s;
+
+    /* Anchos máximos */
+    --max-width-content: 1400px;
+
+    /* Z-index */
+    --z-header: 1000;
+    --z-whatsapp: 1000;
+}

@@ -1,0 +1,1157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jay Be Mobiliario | Muebles de Melamina a Medida en Lima</title>
+    <meta name="description" content="Diseñamos y fabricamos muebles de melamina personalizados. Cocinas, closets, escritorios y más. Calidad garantizada en Lima, Perú.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #2c3e50;
+            --secondary: #e67e22;
+            --accent: #3498db;
+            --light: #ecf0f1;
+            --dark: #1a1a1a;
+            --white: #ffffff;
+            --shadow: rgba(0, 0, 0, 0.1);
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--dark);
+            overflow-x: hidden;
+        }
+
+        /* Header */
+        header {
+            background: var(--white);
+            box-shadow: 0 2px 10px var(--shadow);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            transition: all 0.3s ease;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 5%;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: var(--primary);
+            letter-spacing: 2px;
+        }
+
+        .logo span {
+            color: var(--secondary);
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--secondary);
+        }
+
+        .cta-header {
+            background: var(--secondary);
+            color: white;
+            padding: 0.7rem 1.5rem;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .cta-header:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(230, 126, 34, 0.4);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--primary) 0%, #34495e 100%);
+            color: white;
+            padding: 150px 5% 80px;
+            margin-top: 70px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120"><path d="M1200 120L0 16.48V0h1200z" fill="rgba(255,255,255,0.05)"/></svg>');
+            background-size: cover;
+            opacity: 0.1;
+        }
+
+        .hero-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-text h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+        }
+
+        .hero-text h1 span {
+            color: var(--secondary);
+        }
+
+        .hero-text p {
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+            color: rgba(255, 255, 255, 0.9);
+        }
+
+        .hero-ctas {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .btn-primary, .btn-secondary {
+            padding: 1rem 2.5rem;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .btn-primary {
+            background: var(--secondary);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: #d35400;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(230, 126, 34, 0.4);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: white;
+            border: 2px solid white;
+        }
+
+        .btn-secondary:hover {
+            background: white;
+            color: var(--primary);
+        }
+
+        .hero-image img {
+            width: 100%;
+            height: auto;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        /* Features Section */
+        .features {
+            padding: 80px 5%;
+            background: var(--light);
+        }
+
+        /* About Section */
+        .about {
+            padding: 80px 5%;
+            background: white;
+        }
+
+        .about-container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+            margin-top: 3rem;
+        }
+
+        .about-text h3 {
+            font-size: 2rem;
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+        }
+
+        .about-text p {
+            font-size: 1.1rem;
+            color: #666;
+            margin-bottom: 1.5rem;
+            line-height: 1.8;
+        }
+
+        .about-stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            margin-top: 2rem;
+            padding: 2rem;
+            background: var(--light);
+            border-radius: 15px;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-item h4 {
+            font-size: 2.5rem;
+            color: var(--secondary);
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-item p {
+            color: var(--primary);
+            font-weight: 600;
+            margin: 0;
+        }
+
+        .about-placeholder {
+            background: var(--light);
+            border-radius: 20px;
+            padding: 3rem 2rem;
+            text-align: center;
+            border: 2px dashed #ccc;
+            min-height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .about-placeholder p {
+            color: #999;
+            font-size: 1rem;
+        }
+
+        .benefits-title {
+            margin-top: 4rem;
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+
+        .benefits-title h3 {
+            font-size: 2rem;
+            color: var(--primary);
+        }
+
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .benefit-card {
+            background: var(--light);
+            padding: 2rem;
+            border-radius: 15px;
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .benefit-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px var(--shadow);
+        }
+
+        .benefit-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .benefit-card h4 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+            font-size: 1.3rem;
+        }
+
+        .benefit-card p {
+            color: #666;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        .work-model {
+            margin-top: 4rem;
+            padding: 3rem;
+            background: linear-gradient(135deg, var(--primary), #34495e);
+            border-radius: 20px;
+            color: white;
+        }
+
+        .work-model h3 {
+            font-size: 2rem;
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .model-steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .model-step {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            padding: 2rem;
+            border-radius: 15px;
+            transition: transform 0.3s;
+        }
+
+        .model-step:hover {
+            transform: translateY(-5px);
+            background: rgba(255, 255, 255, 0.15);
+        }
+
+        .model-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .model-step h4 {
+            margin-bottom: 1rem;
+            font-size: 1.2rem;
+        }
+
+        .model-step p {
+            font-size: 0.95rem;
+            line-height: 1.6;
+            opacity: 0.9;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .section-title h2 {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        .section-title p {
+            font-size: 1.1rem;
+            color: #666;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .feature-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px var(--shadow);
+            transition: transform 0.3s, box-shadow 0.3s;
+            text-align: center;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .feature-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .feature-card h3 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+            font-size: 1.4rem;
+        }
+
+        /* Services Section */
+        .services {
+            padding: 80px 5%;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .service-card {
+            position: relative;
+            border-radius: 15px;
+            overflow: hidden;
+            height: 350px;
+            cursor: pointer;
+            box-shadow: 0 5px 20px var(--shadow);
+            transition: transform 0.3s;
+        }
+
+        .service-card:hover {
+            transform: scale(1.05);
+        }
+
+        .service-bg {
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        .service-bg::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.3);
+        }
+
+        .service-content {
+            position: relative;
+            z-index: 2;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+        }
+
+        .service-content h3 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .service-content p {
+            font-size: 1rem;
+            opacity: 0.9;
+        }
+
+        /* Process Section */
+        .process {
+            padding: 80px 5%;
+            background: var(--primary);
+            color: white;
+        }
+
+        .process-steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            max-width: 1400px;
+            margin: 3rem auto 0;
+        }
+
+        .step {
+            text-align: center;
+            position: relative;
+        }
+
+        .step-number {
+            width: 80px;
+            height: 80px;
+            background: var(--secondary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            font-weight: bold;
+            margin: 0 auto 1.5rem;
+            box-shadow: 0 5px 20px rgba(230, 126, 34, 0.4);
+        }
+
+        .step h3 {
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+
+        /* Gallery Section */
+        .gallery {
+            padding: 80px 5%;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-top: 3rem;
+        }
+
+        .gallery-item {
+            aspect-ratio: 4/3;
+            background: var(--light);
+            border-radius: 15px;
+            overflow: hidden;
+            position: relative;
+            cursor: pointer;
+            transition: transform 0.3s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 2px dashed #ccc;
+        }
+
+        .gallery-item:hover {
+            transform: scale(1.05);
+        }
+
+        /* CTA Section */
+        .cta-section {
+            padding: 80px 5%;
+            background: linear-gradient(135deg, var(--secondary), #d35400);
+            color: white;
+            text-align: center;
+        }
+
+        .cta-section h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .cta-section p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn-white {
+            background: white;
+            color: var(--secondary);
+            padding: 1rem 2.5rem;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .btn-white:hover {
+            background: var(--light);
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--primary);
+            color: white;
+            padding: 3rem 5% 1.5rem;
+        }
+
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-section h3 {
+            margin-bottom: 1rem;
+            color: var(--secondary);
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-section a {
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-section a:hover {
+            color: var(--secondary);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .social-links a {
+            width: 40px;
+            height: 40px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: background 0.3s;
+        }
+
+        .social-links a:hover {
+            background: var(--secondary);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: rgba(255, 255, 255, 0.6);
+        }
+
+        /* WhatsApp Float Button */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: #25D366;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            box-shadow: 0 5px 20px rgba(37, 211, 102, 0.5);
+            z-index: 1000;
+            cursor: pointer;
+            transition: transform 0.3s;
+            text-decoration: none;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+
+            .hero-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .hero-text h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero-ctas {
+                justify-content: center;
+            }
+
+            .about-content {
+                grid-template-columns: 1fr;
+            }
+
+            .about-stats {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+            }
+
+            .stat-item h4 {
+                font-size: 2rem;
+            }
+
+            .model-steps {
+                grid-template-columns: 1fr;
+            }
+
+            .section-title h2 {
+                font-size: 2rem;
+            }
+
+            .cta-section h2 {
+                font-size: 2rem;
+            }
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-in-up {
+            animation: fadeInUp 0.8s ease-out;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <div class="logo">JAY<span>BE</span></div>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#quienes-somos">Quiénes Somos</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#proceso">Proceso</a></li>
+                <li><a href="#galeria">Galería</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+            <a href="#contacto" class="cta-header">Cotiza Ahora</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <div class="hero-text fade-in-up">
+                <h1>Muebles de <span>Melamina</span> a tu Medida</h1>
+                <p>Diseñamos y fabricamos muebles personalizados que transforman tu espacio. Calidad, diseño y funcionalidad en cada proyecto.</p>
+                <div class="hero-ctas">
+                    <a href="#contacto" class="btn-primary">
+                        📱 Solicitar Cotización
+                    </a>
+                    <a href="#galeria" class="btn-secondary">
+                        👁️ Ver Proyectos
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://jaybemobiliario.com/wp-content/uploads/2025/07/f695c0e6-d627-4cb5-bd66-5ffb8189be0d_16-9-discover-aspect-ratio_default_0-1.jpg" alt="Muebles de melamina personalizados Jay Be Mobiliario" srcset="https://jaybemobiliario.com/wp-content/uploads/2025/07/f695c0e6-d627-4cb5-bd66-5ffb8189be0d_16-9-discover-aspect-ratio_default_0-1.jpg 865w, https://jaybemobiliario.com/wp-content/uploads/2025/07/f695c0e6-d627-4cb5-bd66-5ffb8189be0d_16-9-discover-aspect-ratio_default_0-1-300x234.jpg 300w, https://jaybemobiliario.com/wp-content/uploads/2025/07/f695c0e6-d627-4cb5-bd66-5ffb8189be0d_16-9-discover-aspect-ratio_default_0-1-768x599.jpg 768w" sizes="(max-width: 865px) 100vw, 865px">
+            </div>
+        </div>
+    </section>
+
+    <!-- Quiénes Somos Section -->
+    <section class="about" id="quienes-somos">
+        <div class="about-container">
+            <div class="section-title">
+                <h2>Quiénes Somos</h2>
+                <p>Expertos en asesoramiento, diseño y fabricación de mobiliario a medida</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Tu Visión, Nuestro Compromiso</h3>
+                    <p>En <strong>Jay Be Mobiliario</strong> somos especialistas en transformar espacios a través del diseño y fabricación de muebles de melamina personalizados. Contamos con un equipo de profesionales en interiorismo que te asesoran en cada paso del proceso.</p>
+
+                    <p>Nos enfocamos en entender tus necesidades específicas para crear soluciones a medida que se adapten perfectamente a tu estilo de vida y espacio disponible. Desde cocinas modernas hasta closets funcionales, cada proyecto es único y diseñado especialmente para ti.</p>
+
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <h4>2 Años</h4>
+                            <p>Garantía extendida</p>
+                        </div>
+                        <div class="stat-item">
+                            <h4>100%</h4>
+                            <p>Personalizado</p>
+                        </div>
+                        <div class="stat-item">
+                            <h4>< 1 Hora</h4>
+                            <p>Diseño en tiempo real</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="about-placeholder">
+                        <p>🏢 Imagen del equipo o taller<br>Muestra tu espacio de trabajo o equipo profesional</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Benefits Grid -->
+            <div class="benefits-title">
+                <h3>Nuestros Beneficios Exclusivos</h3>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">👨‍🎨</div>
+                    <h4>Asesoría Profesional</h4>
+                    <p>Asesoramiento de un profesional en interiorismo para optimizar tu espacio</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">⚡</div>
+                    <h4>Diseño en Tiempo Real</h4>
+                    <p>Visualiza tu mueble en menos de una hora con diseño 3D personalizado</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🎯</div>
+                    <h4>Visualización 3D</h4>
+                    <p>Ve cómo lucirá tu mueble en tu espacio antes de fabricarlo</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🛡️</div>
+                    <h4>2 Años de Garantía</h4>
+                    <p>Garantía extendida en todos nuestros muebles y fabricación</p>
+                </div>
+            </div>
+
+            <!-- Work Model -->
+            <div class="work-model">
+                <h3>Nuestro Modelo de Trabajo</h3>
+                <div class="model-steps">
+                    <div class="model-step">
+                        <div class="model-icon">🛋️</div>
+                        <h4>1. Elige tu Mueble Ideal</h4>
+                        <p>Escoge el modelo que servirá como base para un diseño 100% a tu medida, o si ya tienes una idea en mente, te asesoramos para que se ajuste perfectamente a tu espacio.</p>
+                    </div>
+                    <div class="model-step">
+                        <div class="model-icon">📅</div>
+                        <h4>2. Agenda tu Cita</h4>
+                        <p>Contáctanos por WhatsApp y coordinemos una reunión virtual sin complicaciones. Rápido, fácil y sin compromiso.</p>
+                    </div>
+                    <div class="model-step">
+                        <div class="model-icon">✏️</div>
+                        <h4>3. Diseño Personalizado</h4>
+                        <p>En menos de una hora te presentamos una propuesta visual clara, adaptada a tus gustos, estilo y necesidades específicas.</p>
+                    </div>
+                    <div class="model-step">
+                        <div class="model-icon">💰</div>
+                        <h4>4. Cotización Inmediata</h4>
+                        <p>Recibe el precio y las imágenes de cómo lucirá tu mueble en tu espacio al terminar tu cita virtual.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="section-title">
+            <h2>¿Por Qué Elegir Jay Be Mobiliario?</h2>
+            <p>Nos diferenciamos por nuestro compromiso con la calidad y el servicio</p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">✏️</div>
+                <h3>Diseño Personalizado</h3>
+                <p>Cada mueble se diseña según tus necesidades específicas y el espacio disponible.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">⭐</div>
+                <h3>Materiales de Calidad</h3>
+                <p>Utilizamos melamina de primera calidad con acabados duraderos y resistentes.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🛠️</div>
+                <h3>Instalación Profesional</h3>
+                <p>Equipo técnico especializado que garantiza un montaje perfecto.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">💰</div>
+                <h3>Precios Competitivos</h3>
+                <p>La mejor relación calidad-precio del mercado sin comprometer la calidad.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">⚡</div>
+                <h3>Entrega Rápida</h3>
+                <p>Tiempos de fabricación e instalación optimizados para tu comodidad.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🛡️</div>
+                <h3>Garantía Extendida</h3>
+                <p>Respaldamos nuestro trabajo con garantía en fabricación e instalación.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="servicios">
+        <div class="section-title">
+            <h2>Nuestros Servicios</h2>
+            <p>Especializados en todo tipo de muebles de melamina</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-bg">
+                    <div class="service-content">
+                        <h3>🍳 Cocinas</h3>
+                        <p>Cocinas modulares funcionales y modernas adaptadas a tu espacio</p>
+                    </div>
+                </div>
+            </div>
+            <div class="service-card">
+                <div class="service-bg">
+                    <div class="service-content">
+                        <h3>👔 Closets</h3>
+                        <p>Optimiza tu espacio con closets diseñados a medida</p>
+                    </div>
+                </div>
+            </div>
+            <div class="service-card">
+                <div class="service-bg">
+                    <div class="service-content">
+                        <h3>💼 Oficinas</h3>
+                        <p>Escritorios, estanterías y muebles corporativos</p>
+                    </div>
+                </div>
+            </div>
+            <div class="service-card">
+                <div class="service-bg">
+                    <div class="service-content">
+                        <h3>📺 Entretenimiento</h3>
+                        <p>Muebles para TV, centros de entretenimiento</p>
+                    </div>
+                </div>
+            </div>
+            <div class="service-card">
+                <div class="service-bg">
+                    <div class="service-content">
+                        <h3>🛏️ Dormitorios</h3>
+                        <p>Camas, veladores y muebles complementarios</p>
+                    </div>
+                </div>
+            </div>
+            <div class="service-card">
+                <div class="service-bg">
+                    <div class="service-content">
+                        <h3>🏪 Comerciales</h3>
+                        <p>Mobiliario para negocios y locales comerciales</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process" id="proceso">
+        <div class="section-title">
+            <h2 style="color: white;">Nuestro Proceso de Trabajo</h2>
+            <p style="color: rgba(255,255,255,0.8);">Simple, transparente y profesional</p>
+        </div>
+        <div class="process-steps">
+            <div class="step">
+                <div class="step-number">1</div>
+                <h3>Contacto</h3>
+                <p>Nos cuentas tu proyecto y agendamos una visita sin compromiso</p>
+            </div>
+            <div class="step">
+                <div class="step-number">2</div>
+                <h3>Medición</h3>
+                <p>Visitamos tu espacio para tomar medidas exactas y asesorarte</p>
+            </div>
+            <div class="step">
+                <div class="step-number">3</div>
+                <h3>Diseño</h3>
+                <p>Creamos el diseño 3D y presupuesto detallado para tu aprobación</p>
+            </div>
+            <div class="step">
+                <div class="step-number">4</div>
+                <h3>Fabricación</h3>
+                <p>Fabricamos tu mueble con los mejores materiales y acabados</p>
+            </div>
+            <div class="step">
+                <div class="step-number">5</div>
+                <h3>Instalación</h3>
+                <p>Instalamos tu mueble de forma profesional y limpia</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="galeria">
+        <div class="section-title">
+            <h2>Nuestros Proyectos</h2>
+            <p>Resultados que hablan por sí solos</p>
+        </div>
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <p style="color: #999;">🖼️ Foto Cocina 1</p>
+            </div>
+            <div class="gallery-item">
+                <p style="color: #999;">🖼️ Foto Closet 1</p>
+            </div>
+            <div class="gallery-item">
+                <p style="color: #999;">🖼️ Foto Oficina 1</p>
+            </div>
+            <div class="gallery-item">
+                <p style="color: #999;">🖼️ Foto Cocina 2</p>
+            </div>
+            <div class="gallery-item">
+                <p style="color: #999;">🖼️ Foto Closet 2</p>
+            </div>
+            <div class="gallery-item">
+                <p style="color: #999;">🖼️ Foto Mueble TV</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section" id="contacto">
+        <h2>¿Listo para Transformar tu Espacio?</h2>
+        <p>Solicita tu cotización gratuita hoy mismo y recibe asesoría personalizada</p>
+        <div class="cta-buttons">
+            <a href="https://api.whatsapp.com/send/?phone=51991407865" class="btn-white" target="_blank">
+                📱 WhatsApp
+            </a>
+            <a href="tel:+51991407865" class="btn-white">
+                📞 Llamar Ahora
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Jay Be Mobiliario</h3>
+                <p>Diseñamos y fabricamos muebles de melamina personalizados con la más alta calidad.</p>
+                <div class="social-links">
+                    <a href="#" target="_blank">📘</a>
+                    <a href="#" target="_blank">📷</a>
+                    <a href="#" target="_blank">▶️</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Servicios</h3>
+                <ul>
+                    <li><a href="#servicios">Cocinas</a></li>
+                    <li><a href="#servicios">Closets</a></li>
+                    <li><a href="#servicios">Oficinas</a></li>
+                    <li><a href="#servicios">Muebles de TV</a></li>
+                    <li><a href="#servicios">Dormitorios</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Enlaces</h3>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#quienes-somos">Quiénes Somos</a></li>
+                    <li><a href="#proceso">Proceso</a></li>
+                    <li><a href="#galeria">Galería</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contacto</h3>
+                <ul>
+                    <li>📍 Lima, Perú</li>
+                    <li>📞 +51 991 407 865</li>
+                    <li>📧 info@jaybemobiliario.com</li>
+                    <li>🕐 Lun - Sáb: 9am - 6pm</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Jay Be Mobiliario. Todos los derechos reservados. | Diseñado con ❤️ en Lima</p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/51991407865?text=Hola%20Jay%20Be,%20quiero%20más%20información" class="whatsapp-float" target="_blank">
+        💬
+    </a>
+
+    <script>
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Header scroll effect
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.style.background = 'rgba(255, 255, 255, 0.98)';
+                header.style.boxShadow = '0 5px 20px rgba(0,0,0,0.1)';
+            } else {
+                header.style.background = 'white';
+                header.style.boxShadow = '0 2px 10px rgba(0,0,0,0.1)';
+            }
+        });
+
+        // Intersection Observer for animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.feature-card, .service-card, .step, .benefit-card, .model-step').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+            el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>

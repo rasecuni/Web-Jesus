@@ -1,0 +1,9 @@
+# Crear o editar .gitignore
+nano .gitignore
+```
+
+Agrega estas líneas:
+```
+.vscode/
+.claude/
+index.html.backup
